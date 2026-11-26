@@ -50,3 +50,6 @@ airflow/logs/
 Thumbs.db
 
 images/
+
+# Notas personales
+docs/notas.md
