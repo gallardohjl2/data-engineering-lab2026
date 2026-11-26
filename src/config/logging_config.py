@@ -3,6 +3,7 @@ Configuración centralizada del logging del proyecto.
 """
 
 import logging
+<<<<<<< HEAD
 from pathlib import Path
 
 
@@ -45,3 +46,18 @@ def setup_logging(project_root: Path) -> None:
     file_handler.setFormatter(formatter)
     root_logger.addHandler(console_handler)
     root_logger.addHandler(file_handler)
+=======
+
+
+def setup_logging() -> None:
+    """
+    Configura el sistema de logging de la aplicación.
+
+    """
+
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
+        datefmt="%Y-%m-%d %H:%M:%S",
+    )
+>>>>>>> 933bc956b03f1cafb5c2ebc03e6bcff632469d3d

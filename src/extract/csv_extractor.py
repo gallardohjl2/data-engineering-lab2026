@@ -121,6 +121,7 @@ def extract_csv(
 
         logger.info("Contrato estructural validado correctamente.")
 
+<<<<<<< HEAD
         records = []
 
         for row_number, record in enumerate(reader, start=2):
@@ -136,6 +137,9 @@ def extract_csv(
 
             record["source_row_number"] = row_number
             records.append(record)
+=======
+        records = list(reader)
+>>>>>>> 933bc956b03f1cafb5c2ebc03e6bcff632469d3d
 
     logger.info(
         "Registros extraídos: %s",
